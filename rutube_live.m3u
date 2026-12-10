@@ -1,0 +1,128 @@
+#EXTM3U
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-10-23/3d/bf/3dbf4826992062aede34c24be9ae9b3c.jpg" group-title="Телепередачи",Apple TV+ — сериалы и фильмы онлайн
+https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=3DHFiLm62hZp3pmN4N9bqw&e=2096912247&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/6f/a6/6fa65c6c8f93494b9ac2b2278ef2bd2e.jpg" group-title="Музыка",FON MUSIC
+https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=tqcwqyO0_5YzdLDbfyT7uA&e=2096912250&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-10-26/32/b2/32b2cc6484bb0e9dcd61ab154296b4a0.jpg" group-title="Телепередачи",FON TV
+https://bl.rutube.ru/livestream/73a6a9716be23b7683fb61b94f52729f/index.m3u8?s=H230uc82U8rOa2uovCPz4w&e=2096912256&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-05-10/3c/c7/3cc7a9b9143624b88fbab52b1d3d8a05.jpg" group-title="Телепередачи",Mobotix Webcams Russia
+https://bl.rutube.ru/livestream/a996e6508b2ff81cd523dae2d14f7bf6/index.m3u8?s=vH3MYY0-K_Wj3uiRAwCGng&e=2096912251&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/ed/ee/edee05190a88355968968bb62a6e2c04.jpg" group-title="Новости и СМИ",RT
+https://bl.rutube.ru/livestream/e553770139adc990ee5f54972ff4121b/index.m3u8?s=nQYbV_RXK-9bCQDIIv9Bdw&e=2096912259&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-04-09/e4/ef/e4ef29d8b167677392a51f5cf430b38f.jpg" group-title="Телепередачи",RUTUBE TV
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=t9V80TOTfEScNz-czRn2nA&e=2096912237&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-03-25/75/f6/75f62fef88b9efbdbc55810553515d53.jpg" group-title="Сериалы",Star Media
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=Lsu5t5DdF2D9GFbcnUt1cQ&e=2096912247&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-03-14/87/c6/87c6d211fd30f5019ebf2bc074b5f7e5.jpg" group-title="Сериалы",Star Media
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=uj7jSIPRxKp0bBQc66aimQ&e=2096912251&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-12-19/56/cf/56cf3398388a803e6595c3c5dceb4fd8.jpg" group-title="Развлечения",Star Media
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=0PKfj9Aw-YR6EMYNUvlY9A&e=2096912254&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/88/81/8881c50ade6c39c0bc1e16ffb24af011.jpg" group-title="Телепередачи",VIVA RUSSIA
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=ItzUMsq8SzZLI9GqeSx22A&e=2096912256&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/51/5b/515ba20c74cb650d45b3d81f1e50f540.jpg" group-title="Телепередачи",Анимач — аниме онлайн
+https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=WE6MRzovNMAfCD0rMt-2Lw&e=2096912254&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-10-01/ef/87/ef87463ec5f8ecd3179dee870ca6230b.jpg" group-title="Телепередачи",ВСЕЛЕННАЯ DC | ФИЛЬМЫ  СЕРИАЛЫ  МУЛЬТФИЛЬМЫ
+https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=Msh3UIyZfKf5H1z2VD64dQ&e=2096912250&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/ff/ec/ffec4cf1d8b2f53d18129d12978c4dca.jpg" group-title="Спорт",Всероссийская федерация волейбола
+https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=_fSjtcOEfLBPAIFyeTSyGQ&e=2096912243&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/09/6d/096da1c750132aad8cd829a78c94c298.jpg" group-title="Телепередачи",Загородный
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=kZnDnc9Y5JmlrCwbDr8zzA&e=2096912250&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-02-16/48/78/48785ecbf870c73f9854a6e3d2625f53.jpg" group-title="Телепередачи",ИЗВЕСТИЯ
+https://bl.rutube.ru/livestream/3c47861a8b4b51639e41be092053b966/index.m3u8?s=5K3ZuIuIvRAcCbZWavCMMQ&e=2096912244&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/60/53/6053fe6304d237123289660ee0a7cb62.jpg" group-title="Телепередачи",Канал Ю
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=BM5PbUkL6BvDQYrRGvsA1Q&e=2096912237&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/c6/7b/c67be0193d077ee152d9f088f1c88775.jpg" group-title="Телепередачи",Кино и Жизнь
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=y2imxLunylrEu-7OKl6_-w&e=2096912262&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-09-02/3e/57/3e5705b8ae012cb674df285db1ddc537.jpg" group-title="Телепередачи",ЛенТВ24
+https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=1wE2pmzTNuW4Pobp0uRdRQ&e=2096912256&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-02-18/e3/e7/e3e7dd8d32236b057fa1b40e89d69e83.jpg" group-title="Телепередачи",Москва 24
+https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=PtFEIHgzWl6UBEMk4n-wKQ&e=2096912250&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/fa/54/fa548936c1ce92980af6a4960c2a68ca.jpg" group-title="Телепередачи",МУЗ-ТВ
+https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=U-VH55TEGo8qrb4rSUqTHQ&e=2096912237&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-09-18/2b/54/2b542ef6e1b644244296338f14173661.jpg" group-title="Телепередачи",Мультач — лучшие мультфильмы
+https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=9nfiDVJELtkD9_S-F9ItRQ&e=2096912255&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-02-26/ed/1b/ed1b7adbc6cb0354884adc626f2e3fa7.jpg" group-title="Телепередачи",НВК «Саха»
+https://bl.rutube.ru/livestream/ca9d955460e0ba17a5a4b3a9b99bb8d2/index.m3u8?s=J9itt56FaS7032vpMxgPbQ&e=2096912249&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-05-12/6c/65/6c65cb6ac729445b1a81407f6ce2ebe4.jpg" group-title="Телепередачи",НТВ
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=AhXT4rkYE66zjAeiqg1hPw&e=2096912230&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/1c/01/1c01996f7f9f1f635ba8421a4c791e63.jpg" group-title="Телепередачи",Образовач — документальные фильмы онлайн
+https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=58SyNx-VrlNvt--CGMQnwA&e=2096912244&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-05-19/fc/b8/fcb82e30908bf6798bcb087070c6b367.jpg" group-title="Телепередачи",Общественное Телевидение России - ОТР
+https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=ERW6vtgdWMfbTtZCn6iHig&e=2096912236&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-05-19/b2/a2/b2a282b910ba94c356505884308978ac.jpg" group-title="Телепередачи",Онлайн-кинотеатр EPIC+
+https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=9oRSK874qAMW6ZcmrUrkaQ&e=2096912248&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-07-07/c2/88/c288e13763f73c9bcb732be8f9c50a04.jpg" group-title="Сериалы",Онлайн-кинотеатр EPIC+
+https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=2RA-LRohTaDHfZfPyQwGZg&e=2096912255&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/e0/2f/e02f8df80c33b519473e37e361eaa834.jpg" group-title="Телепередачи",Охотник и рыболов
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=XRRD9OCl01c-Pu8fpv7buw&e=2096912246&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-09-21/24/95/2495f5c3038d85c003c2c5a69f874407.jpg" group-title="Телепередачи",Первый канал
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=qxizlg7ZVMGKXznGUBI3Kw&e=2096912235&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-04-24/73/c1/73c1d0ea5bfe8d9d77cb9861bae5e7e1.jpg" group-title="Новости и СМИ",РБК
+https://bl.rutube.ru/livestream/88f6485ee28d56daf13302ac6fe3d931/index.m3u8?s=j1PiTuh57zGhB8TADyCSig&e=2096912243&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/3b/81/3b81d4abdaa6a742dda888fdb904b3a8.jpg" group-title="Телепередачи",Рифей-ТВ
+https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=gDSkfwDQx-t87iZD2T9-3g&e=2096912255&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/9d/79/9d79dcc82e1ad9b4c30692ac49a46681.jpg" group-title="Телепередачи",Россия 24
+https://bl.rutube.ru/livestream/ad6ba2e9e587406b29978b861b7b7dd1/index.m3u8?s=nGYA8UunCH5vW0poTcrXdw&e=2096912241&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-04-28/2b/d5/2bd5f0df35648303cafc6a2da6f62c12.jpg" group-title="Музыка",РУ.ТВ
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=EKClxpcensvm7YLBOHHjjw&e=2096912261&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/e6/23/e623624aa39757060dca875f4febd9d0.jpg" group-title="Телепередачи",Смайл ТВ
+https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=LNiaObVTBrweMfVn2tFMig&e=2096912254&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/30/13/3013f4e56c3e91c55be5de3927d25e3f.jpg" group-title="Телепередачи",Соловьёв LIVE
+https://bl.rutube.ru/livestream/c9b87c0b00cfff9b37f95b9c8e4eed42/index.m3u8?s=rQ_tKN5s5UcxgA7fATCk7g&e=2096912247&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-02-27/47/cb/47cb5901b0c450795bd1f80a98518ea1.jpg" group-title="Телепередачи",СТС Love | Телеканал
+https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=Jv13vFi4VpH2x9rpTFi8PA&e=2096912244&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-11-16/f2/a1/f2a151d0db8fb9133140c3f9ad661f87.jpg" group-title="Телепередачи",ТВОЙ КИНОТЕАТР | MOVIE TIME CINEMA
+https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=efPvYx5DJGJhPzOz2rRlnw&e=2096912241&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-08-27/c1/58/c158f2953bf501c79015111beffbc606.jpg" group-title="Телепередачи",ТВОЙ КИНОТЕАТР | MOVIE TIME CINEMA
+https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=uYkNAqijDOUZU3RYTN7Prw&e=2096912243&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-08-21/73/d0/73d04308984b0ccdfd3e64def993519e.jpg" group-title="Телепередачи",ТВОЙ КИНОТЕАТР | MOVIE TIME CINEMA
+https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=xdjym2gOucKgO55Om93s7w&e=2096912243&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-10-30/ca/a5/caa5c9301410d6df8f8b27998305f9eb.jpg" group-title="Телепередачи",ТВОЙ КИНОТЕАТР | MOVIE TIME CINEMA
+https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=Jukec3FKstHRwbJVJVRZOQ&e=2096912244&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-08-28/66/0b/660b249cc8ae5b083c3f6a6f9761ad75.jpg" group-title="Телепередачи",ТВОЙ КИНОТЕАТР | MOVIE TIME CINEMA
+https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=GcuVkwgPfqiCLHuWyO6_Fg&e=2096912244&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-11-13/15/b0/15b058ea525c4699916ba955ac4e7727.jpg" group-title="Телепередачи",ТВОЙ КИНОТЕАТР | MOVIE TIME CINEMA
+https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=bUV3xXz1qZyxELHMlsSMww&e=2096912248&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/8f/12/8f1269d379733930da2cb454487c44bb.jpg" group-title="Новости и СМИ",Телеканал "Магас"
+https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=oJyat6ucPhBXiLA5W6jdvQ&e=2096912258&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/8f/81/8f81d6eee5dd79054a3559dea18c1175.jpg" group-title="Телепередачи",Телеканал 2x2
+https://bl.rutube.ru/livestream/3d049e88a9b8dc64f4654d712e252d2c/index.m3u8?s=gTb3j2t1-eVg0e9V-PTU8g&e=2096912243&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-03-27/9d/b0/9db0b76e2e943e6e862e26e93600fb59.jpg" group-title="Телепередачи",Телеканал 360
+https://bl.rutube.ru/livestream/d14fcf59cb7d07a26c48ebc8c6565f44/index.m3u8?s=WZjZf6NxBWFUrQ6jHpmO3g&e=2096912256&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/9b/34/9b34b6c83859a0c55a8444c7181d0bc7.jpg" group-title="Телепередачи",Телеканал 78
+https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=z2CpGZlqPbZLTKkvcryK3g&e=2096912250&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/9a/c0/9ac0a66ce840a369f9ae27e9366e972b.jpg" group-title="Телепередачи",Телеканал «Кубань 24»
+https://bl.rutube.ru/livestream/cb2f1d99b88c9b4d38df05cd7fa0a6c2/index.m3u8?s=aaJZZfDeLuYG8qJYBB3_uA&e=2096912256&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-02-16/ee/70/ee7072db0a94c2016da77b850b47516e.jpg" group-title="Телепередачи",Телеканал «ЧЕ!»
+https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=ez0ZUWW_h7EFj11JPRcsLA&e=2096912242&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-04-10/98/da/98da0761d4cc10522e7c0a7f8129d64a.jpg" group-title="Телепередачи",Телеканал Беларусь 1
+https://bl.rutube.ru/livestream/da760ca73396be9f7bc1589dba81036b/index.m3u8?s=sLHrhRUztnPYLzBPZu7QmQ&e=2096912261&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/6b/6b/6b6be08b028b7698add5ded5887bda22.jpg" group-title="Телепередачи",ТЕЛЕКАНАЛ ЗВЕЗДА
+https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=-zEf8_XuTw1hzpC6CnFSlg&e=2096912236&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/c9/cc/c9cc506de874ecf22cbc2005ecc2891a.jpg" group-title="Телепередачи",Телеканал Культура
+https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=_kR7S6vMd013KfZjrg_F2Q&e=2096912246&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2025-11-14/39/9b/399b50d8d10a5751fd794666b688a720.jpg" group-title="Телепередачи",Телеканал МИР
+https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=2nWyZDQv7V8semR2YC5biQ&e=2096912236&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/bf/51/bf513262303215470fac8c043a8f2008.jpg" group-title="Телепередачи",Телеканал СПАС
+https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=1qv75dssDlERBs4wv1Iw6Q&e=2096912245&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/a1/0f/a10ff527628e438ac6c231ab39701fd6.jpg" group-title="Телепередачи",Телеканал Суббота!
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=-wXU7J0IEzLR5RcFjXenew&e=2096912244&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-09-09/5a/e3/5ae3b120b997425ba32a14a81a403582.jpg" group-title="Телепередачи",Телеканал ТВ-3
+https://bl.rutube.ru/livestream/ff99b4d6cc81635fdcd094af044d8d96/index.m3u8?s=vLIwmy81VNifI9KNqj6L_w&e=2096912235&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2024-10-10/65/9e/659ec429122b04b1b4a4e16c08d6fb4e.jpg" group-title="Телепередачи",Телеканал ТНТ
+https://bl.rutube.ru/livestream/f02b63bc8f0ed4dba04bbfce4a1119c5/index.m3u8?s=2gPIDXXTNcWqlLhgpDo5Lg&e=2096912230&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/be/30/be30dccb3d48fb487ae9f753146abf4d.jpg" group-title="Телепередачи",Телеканалы мира онлайн
+https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=3i5d1HdLBmQzge1nTOSejw&e=2096912248&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/43/ce/43cee89724524828098e3aaadeb06d6f.jpg" group-title="Телепередачи",Телеканалы мира онлайн
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=c6U_rLPJjycF6-1Eo5qcQQ&e=2096912249&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/36/4f/364ff4b25adc4aaed5cf823b258dd56a.jpg" group-title="Телепередачи",Телеканалы мира онлайн
+https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=B_umdNi8PaXPuNPQLAYtRw&e=2096912251&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2024-12-17/06/62/06620a34cfbdfb6b0297340d2c2d5c13.jpg" group-title="Мультфильмы",Телеканалы мира онлайн
+https://bl.rutube.ru/livestream/2b06a5c4c688fdc05014acb4cba83de0/index.m3u8?s=zE4NATEQR9oPqsytRlzVQA&e=2096912255&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-09-10/cb/f5/cbf5dcc10e9d82057358423097305e02.jpg" group-title="Телепередачи",Телеканалы мира онлайн
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=NtaBgRApgWio51zq_L8pJQ&e=2096912257&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-02-10/26/a8/26a8d8f87da8dc7c90d68a90c1b8fe93.jpg" group-title="Телепередачи",ТНТ4
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=s1VI2fYWV_PLPuNLgjKRmA&e=2096912237&scheme=https
+#EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/video/2026-05-27/6e/96/6e96209443bd19b6fe451b90d95e556c.jpg" group-title="Телепередачи",Центральное телевидение
+https://bl.rutube.ru/livestream/d751dcb6c61658ec76461bc166d6e529/index.m3u8?s=sbc8-JAyixXH21NjbGArYg&e=2096912257&scheme=https
