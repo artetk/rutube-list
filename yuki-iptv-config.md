@@ -32,7 +32,7 @@ sudo apt update && sudo apt install -y ~/yuki-iptv_0.0.15-1_all.deb
 
 # 4. Удаляем временные папки сборки (сам .deb-файл можно оставить)
 rm -rf ~/yuki-iptv ~/yuki-iptv-pkg
-
+Используйте код с осторожностью.
 (Примечание: при установке локального .deb из домашней папки apt выведет стандартное уведомление про пользователя _apt — это не ошибка, пакет устанавливается штатно).
 
 2. Куда вставлять параметры mpv
@@ -57,13 +57,13 @@ text
 
 text
 --ao=alsa,pulse,pipewire --hls-bitrate=3500000 --hwdec=no
-
+Используйте код с осторожностью.
 
 1080p — Максимальное качество (без ограничения битрейта)
 
 text
 --ao=alsa,pulse,pipewire --hls-bitrate=max --hwdec=no
-
+Используйте код с осторожностью.
 
 4. Расширенные профили (для ультраслабых CPU / Celeron T3000)
 
@@ -74,17 +74,18 @@ text
 Для нестабильного интернета или максимальной разгрузки процессора.
 text
 --ao=alsa,pulse,pipewire --hwdec=no --hls-bitrate=1500000 --gpu-api=opengl --opengl-es=no --vd-lavc-threads=0 --scale=bilinear --cscale=bilinear --dscale=bilinear --dither-depth=no --deband=no --audio-buffer=1.0 --autosync=30 --framedrop=vo
-
+Используйте код с осторожностью.
 
 2. 720p — Оптимальный баланс (до 3.5 Мбит/с)
 
 Компромисс между чёткостью картинки и стабильным FPS.
 text
 --ao=alsa,pulse,pipewire --hwdec=no --hls-bitrate=3500000 --gpu-api=opengl --opengl-es=no --vd-lavc-threads=0 --vd-lavc-skiploopfilter=all --scale=bilinear --cscale=bilinear --dscale=bilinear --correct-downscaling=no --sigmoid-upscaling=no --dither-depth=no --deband=no --audio-buffer=1.0 --autosync=30 --framedrop=vo
-
+Используйте код с осторожностью.
 
 3. 1080p — Экстремальный для FullHD
 
 Максимальное урезание качества фильтрации ради возможности смотреть 1080p на устаревшем железе.
 text
 --ao=alsa,pulse,pipewire --hwdec=no --hls-bitrate=max --gpu-api=opengl --opengl-es=no --vd-lavc-threads=0 --vd-lavc-skiploopfilter=all --vd-lavc-skipidct=all --scale=nearest --cscale=nearest --dscale=nearest --correct-downscaling=no --sigmoid-upscaling=no --dither-depth=no --deband=no --audio-buffer=1.0 --autosync=30 --framedrop=vo
+Используйте код с осторожностью.
