@@ -10,7 +10,7 @@
 
 ```bash
 # 1. Скачиваем исходники
-git clone https://github.com ~/yuki-iptv
+git clone https://github.com/itachi-re/yuki-iptv.git ~/yuki-iptv
 
 # 2. Готовим структуру .deb-пакета
 mkdir -p ~/yuki-iptv-pkg/DEBIAN
